@@ -1,0 +1,14 @@
+[
+    {
+        "nama": "Ryan",
+        "username": "ryan",
+        "password": "$2y$10$....",
+        "role": "pelanggan"
+    },
+    {
+        "nama": "Yyansy",
+        "username": "pelanggan@example.com",
+        "password": "$2y$10$aIH1xYGSGBHpFVwxwbEmweXE8hZQClwiqT6qXcYKoSUAG1C6LvxiO",
+        "role": "pelanggan"
+    }
+]

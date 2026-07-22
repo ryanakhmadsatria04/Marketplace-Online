@@ -1,0 +1,119 @@
+[
+    {
+        "id": 1,
+        "pelanggan": "Ryan",
+        "email": "pelanggan@example.com",
+        "items": [
+            {
+                "id": 2,
+                "name": "Sendok & Garpu",
+                "price": 75000,
+                "qty": 1,
+                "subtotal": 75000
+            }
+        ],
+        "total": 75000,
+        "metode": "bank",
+        "bukti": "uploads\/bukti_1764608688_7339.png",
+        "status": "Pembayaran diterima",
+        "badge": "success",
+        "created_at": "2025-12-01 18:04:48"
+    },
+    {
+        "id": 2,
+        "pelanggan": "Yyansyyy",
+        "email": "pelanggan@example.com",
+        "items": [
+            {
+                "id": 1,
+                "name": "Cermin Saku",
+                "price": 25000,
+                "qty": 1,
+                "subtotal": 25000
+            }
+        ],
+        "total": 25000,
+        "metode": "bank",
+        "bukti": "uploads\/bukti_1765765451_9848.jpg",
+        "status": "Pembayaran ditolak",
+        "badge": "danger",
+        "created_at": "2025-12-15 03:24:11"
+    },
+    {
+        "id": 3,
+        "pelanggan": "Ari",
+        "email": "pelanggan@example.com",
+        "items": [
+            {
+                "id": 2,
+                "name": "Sendok & Garpu",
+                "price": 75000,
+                "qty": 1,
+                "subtotal": 75000
+            }
+        ],
+        "total": 75000,
+        "metode": "bank",
+        "bukti": "uploads\/bukti_1765767157_3120.jpg",
+        "status": "Pembayaran ditolak",
+        "badge": "danger",
+        "created_at": "2025-12-15 03:52:37"
+    },
+    {
+        "id": 4,
+        "pelanggan": "Pelanggan",
+        "email": "pelanggan@example.com",
+        "items": [
+            {
+                "id": 3,
+                "name": "Tote Bag",
+                "price": 50000,
+                "qty": 1,
+                "subtotal": 50000
+            }
+        ],
+        "total": 50000,
+        "metode": "bank",
+        "bukti": "uploads\/bukti_1765960836_5217.jpg",
+        "status": "Pembayaran ditolak",
+        "badge": "danger",
+        "created_at": "2025-12-17 09:40:36"
+    },
+    {
+        "id": 5,
+        "pelanggan": "Pelanggan",
+        "email": "pelanggan@example.com",
+        "items": [
+            {
+                "id": 1,
+                "name": "Cermin Saku",
+                "price": 25000,
+                "qty": 1,
+                "subtotal": 25000
+            }
+        ],
+        "total": 25000,
+        "metode": "bank",
+        "bukti": "uploads\/bukti_1766975639_4726.jpg",
+        "status": "Pembayaran diterima",
+        "badge": "success",
+        "created_at": "2025-12-29 03:33:59"
+    },
+    {
+        "id": "ORD6a60b1fe4fba0",
+        "tanggal": "2026-07-22 14:05:18",
+        "username": "pelanggan@example.com",
+        "nama": "Yyansy",
+        "items": [
+            {
+                "id": 0,
+                "name": "Cermin Saku",
+                "price": 25000,
+                "qty": 5,
+                "subtotal": 125000
+            }
+        ],
+        "total": 125000,
+        "status": "Menunggu Pembayaran"
+    }
+]

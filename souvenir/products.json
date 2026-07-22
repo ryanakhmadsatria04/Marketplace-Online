@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "name": "Cermin Saku",
+        "price": 25000,
+        "stock": 45,
+        "image": "s2.jpeg"
+    },
+    {
+        "id": 2,
+        "name": "Sendok & Garpu",
+        "price": 75000,
+        "stock": 30,
+        "image": "s3.jpeg"
+    },
+    {
+        "id": 3,
+        "name": "Tote Bag",
+        "price": 50000,
+        "stock": 40,
+        "image": "s4.jpeg"
+    },
+    {
+        "id": 4,
+        "name": "yyyy",
+        "price": 25000,
+        "stock": 1234,
+        "image": "uploads\/1784709939_titit.jpg"
+    },
+    {
+        "id": 5,
+        "name": "yyy",
+        "price": 1200,
+        "stock": 12345,
+        "image": "uploads\/1784709996_Juuzo Suzuya.jpg"
+    }
+]
